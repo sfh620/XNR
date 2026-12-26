@@ -1,0 +1,23 @@
+# Unreal Engine generated
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+
+# Visual Studio / IDE
+/.vs/
+/.idea/
+/.vscode/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.vcxproj.user
+*.user
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log
